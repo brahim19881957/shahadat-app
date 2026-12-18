@@ -1,0 +1,24 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>صانع الشهادات المدرسية – الأستاذ إبراهيم الخليل</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+<header><b>صانع الشهادات المدرسية</b><small>حقوق التصميم وإعداد التطبيق: الأستاذ إبراهيم الخليل</small>
+<div class="bar"><button id="undo" title="تراجع">↶</button><button id="redo" title="إعادة">↷</button><button id="prev">معاينة</button><button id="reset">الأصل</button></div></header>
+<div id="work"><div id="stage"><div id="wrap"><img id="bg" alt=""><canvas id="c" width="1123" height="794"></canvas></div></div>
+<div class="zoom"><button id="zo">−</button><span id="zv">100%</span><button id="zi">+</button><button id="zf">ملاءمة</button></div></div>
+<section id="panel"><nav id="tabs"></nav><div id="body">
+<div data-t="tpl"><p class="h">اختر نوع الشهادة</p><div class="seg"><button data-g="b">شهادة الأولاد</button><button data-g="g">شهادة البنات</button><button data-g="c">قوالبي</button></div><div id="thumbs"></div><label>إضافة قالب شهادة فارغة من صورتك<input type="file" id="tf" accept="image/*"></label><button id="tdel" hidden>حذف هذا القالب</button></div>
+<div data-t="data"><div class="grid"><label>اسم التلميذ<input data-k="name"></label><label>المدرسة<input data-k="school"></label><label>الأستاذ(ة)<input data-k="teacher"></label><label>القسم<input data-k="section"></label><label>السنة الدراسية<input data-k="year"></label><label>التاريخ<input data-k="date" type="date"></label><label class="w2">عبارة التهنئة<input data-k="congrats"></label><label class="w2">ملاحظة تشجيعية<input data-k="note"></label></div>
+<button class="pri" id="ins">إدراج / تحديث النصوص</button><button id="next">تلميذ جديد (تفريغ الاسم)</button>
+<label>عدة تلاميذ: اسم في كل سطر<textarea id="names" rows="3"></textarea></label><button id="batch">تصدير الكل في PDF واحد</button></div>
+<div data-t="text"><div class="row"><button class="pri" id="addT">+ إضافة نص</button><button id="addF">+ إضافة نص حر</button></div>
+<div id="tc"><label>النص<textarea id="tx" rows="2"></textarea></label>
+<div class="row"><select id="ff"><option>Cairo</option><option>Tajawal</option><option>Amiri</option><option>Lalezar</option><option>Reem Kufi</option><option>El Messiri</option><option>Aref Ruqaa</option></select><input type="color" id="col" value="#14215c"><button id="bd">B</button></div>
+<label>الحجم <input type="range" id="sz" min="12" max="140"></label><label>التدوير <input type="range" id="rt" min="-180" max="180"></label>
+<div class="row"><button data-a="right">يمين</button><button data-a="center">وسط</button><button data-a="left">يسار</button></div>
+<div class="row"><button id="dup">نسخ</button><button id="del">حذف</button><button id="fw">للأمام</button><button id="bk">للخلف</button></div></div></div>
+<div data-t="img"><p class="h" id="imgn">صورة الطفلة متاحة في شهادة البنات فقط.</p><input type="file" id="pf" accept="image/*"><label>تكبير/تصغير الصورة<input type="range" id="pz" min="30" max="400" value="100"></label><button id="pdel">إزالة الصورة واسترجاع التصميم</button><p class="h">اسحب الصورة داخل الإطار الذهبي لضبط موضعها.</p></div>
+<div data-t="exp"><div class="row"><button class="pri" id="xp">PDF</button><button class="pri" id="xn">PNG</button><button class="pri" id="xj">JPG</button><button id="xpr">طباعة</button></div><p class="h" id="msg"></p></div>
+</div></section></div>
+<div id="pv" hidden><button id="pvx">إغلاق ✕</button><img id="pvi"></div><img id="pimg" alt="">
+<script src="lib/fabric.min.js"></script><script src="lib/jspdf.umd.min.js"></script><script src="templates.js"></script><script src="app.js"></script></body></html>
